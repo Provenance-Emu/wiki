@@ -15,11 +15,11 @@ None of these packages knows which app it is in. App group names, CloudKit conta
 | [SkinKit](#skinkit) | Controller skins: `.deltaskin` / `.manicskin` parsing, the Format 2 renderer, the skin manager and store browser, RetroArch overlay import, and the TV bezels around the picture (`SkinKitBezels`). | [0.15.0](https://github.com/Provenance-Emu/SkinKit/releases/tag/0.15.0) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, visionOS 1 |
 | [GamepadKit](#gamepadkit) | Controller handling: element-name mapping, positional fallback for plain HID pads, pad family detection, pause triggers, and a synthesized extended gamepad for pads iOS exposes without one (Switch Online SNES / N64 / Mega Drive, generic USB and Bluetooth pads). | [0.4.0](https://github.com/Provenance-Emu/GamepadKit/releases/tag/0.4.0) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, visionOS 1 |
 | [PVSystems](#pvsystems) | `SystemIdentifier` and per-system metadata: TheGamesDB / libretrodb / OpenVGDB IDs, RetroAchievements console IDs, the per-game BIOS manifest. | [1.0.4](https://github.com/Provenance-Emu/PVSystems/releases/tag/1.0.4) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
-| [PVLookup](#pvlookup) | Game metadata, artwork and cheat lookup over libretrodb, OpenVGDB, TheGamesDB, ShiraGame and the libretro cheat database. Ships no database bytes; they are release assets fetched at build time. | [1.1.1](https://github.com/Provenance-Emu/PVLookup/releases/tag/1.1.1) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
+| [PVLookup](#pvlookup) | Game metadata, artwork and cheat lookup over libretrodb, OpenVGDB, TheGamesDB, ShiraGame and the libretro cheat database. Ships no database bytes; they are release assets fetched at build time. | [1.2.1](https://github.com/Provenance-Emu/PVLookup/releases/tag/1.2.1) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
 | [PVPatchEngine](#pvpatchengine) | Streaming ROM and disc patch engine: IPS, BPS, UPS, PPF and xdelta3, with bounded memory and 64-bit offsets. C core, Swift API. | [1.0.5](https://github.com/Provenance-Emu/PVPatchEngine/releases/tag/1.0.5) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVWebServer](#pvwebserver) | HTTP and WebDAV server on one port, built on Network.framework, with a route registry. Powers the in-app file manager and uploads. | [1.3.6](https://github.com/Provenance-Emu/PVWebServer/releases/tag/1.3.6) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 11, watchOS 9, visionOS 1 |
 | [PVWidgets](#pvwidgets) | Home screen game widgets: grid and list drawn from the widget's real size, the Show and Layout options, cover decoding. | [0.1.3](https://github.com/Provenance-Emu/PVWidgets/releases/tag/0.1.3) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
-| [PVLibrarySnapshot](#pvlibrarysnapshot) | The App Group snapshot and cover JPEGs an app writes for its extensions; the tvOS Top Shelf reads it. | [1.1.0](https://github.com/Provenance-Emu/PVLibrarySnapshot/releases/tag/1.1.0) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
+| [PVLibrarySnapshot](#pvlibrarysnapshot) | The App Group snapshot and cover JPEGs an app writes for its extensions; the tvOS Top Shelf reads it. | [1.2.0](https://github.com/Provenance-Emu/PVLibrarySnapshot/releases/tag/1.2.0) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVHelp](#pvhelp) | In-app help from a GitBook wiki repo: navigation, page fetch and cache, GitBook preprocessing, offline fallback. | [1.0.3](https://github.com/Provenance-Emu/PVHelp/releases/tag/1.0.3) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
 | [PVRemoteLibrary](#pvremotelibrary) | One model of "a game somewhere": on this device, on an emulator content server, on a RomM share or on a nearby peer. Matching, merged library rows, an on-disk catalogue and cover cache. | [0.3.5](https://github.com/Provenance-Emu/PVRemoteLibrary/releases/tag/0.3.5) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVSyncRules](#pvsyncrules) | What an emulator app syncs: `SyncClassifier` (save state, battery save, ROM, BIOS), `SyncableFileType`, `SyncPolicy`. Pure value types, no I/O. | [1.0.7](https://github.com/Provenance-Emu/PVSyncRules/releases/tag/1.0.7) | iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
@@ -111,16 +111,16 @@ Controller handling: element-name mapping, positional fallback for plain HID pad
 Game metadata, artwork and cheat lookup over libretrodb, OpenVGDB, TheGamesDB, ShiraGame and the libretro cheat database. Ships no database bytes; they are release assets fetched at build time.
 
 * **Repository:** [github.com/Provenance-Emu/PVLookup](https://github.com/Provenance-Emu/PVLookup)
-* **Latest version:** [1.1.1](https://github.com/Provenance-Emu/PVLookup/releases/tag/1.1.1), released 2026-12-01 (prebuilt XCFramework)
+* **Latest version:** [1.2.1](https://github.com/Provenance-Emu/PVLookup/releases/tag/1.2.1), released 2026-12-03 (prebuilt XCFramework)
 * **Releases:** [all versions](https://github.com/Provenance-Emu/PVLookup/releases)
 * **Used by:** Provenance, iFly, iCube
 * **Platforms:** iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1
-* **Languages:** Swift 91%, Python 7%, Shell 2%
+* **Languages:** Swift 89%, Python 9%, Shell 2%
 * **License:** [see the repository](https://github.com/Provenance-Emu/PVLookup)
 * **Topics:** [box-art](https://github.com/topics/box-art), [cheats](https://github.com/topics/cheats), [emulation](https://github.com/topics/emulation), [emulator](https://github.com/topics/emulator), [game-metadata](https://github.com/topics/game-metadata), [ios](https://github.com/topics/ios), [libretrodb](https://github.com/topics/libretrodb), [openvgdb](https://github.com/topics/openvgdb), [provenance](https://github.com/topics/provenance), [retrogaming](https://github.com/topics/retrogaming), [spm](https://github.com/topics/spm), [sqlite](https://github.com/topics/sqlite), [swift](https://github.com/topics/swift), [swift-package](https://github.com/topics/swift-package), [thegamesdb](https://github.com/topics/thegamesdb), [tvos](https://github.com/topics/tvos), [xcframework](https://github.com/topics/xcframework)
 
 ```swift
-.package(url: "https://github.com/Provenance-Emu/PVLookup.git", from: "1.1.1")
+.package(url: "https://github.com/Provenance-Emu/PVLookup.git", from: "1.2.1")
 ```
 
 The databases are published as `databases-YYYY-MM-DD` releases on the repository; an app pins one by sha256 and bundles the zips.
@@ -183,7 +183,7 @@ Home screen game widgets: grid and list drawn from the widget's real size, the S
 The App Group snapshot and cover JPEGs an app writes for its extensions; the tvOS Top Shelf reads it.
 
 * **Repository:** [github.com/Provenance-Emu/PVLibrarySnapshot](https://github.com/Provenance-Emu/PVLibrarySnapshot)
-* **Latest version:** [1.1.0](https://github.com/Provenance-Emu/PVLibrarySnapshot/releases/tag/1.1.0), released 2026-12-03 (prebuilt XCFramework)
+* **Latest version:** [1.2.0](https://github.com/Provenance-Emu/PVLibrarySnapshot/releases/tag/1.2.0), released 2026-12-03 (prebuilt XCFramework)
 * **Releases:** [all versions](https://github.com/Provenance-Emu/PVLibrarySnapshot/releases)
 * **Used by:** Provenance, iFly, iCube
 * **Platforms:** iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1
@@ -192,7 +192,7 @@ The App Group snapshot and cover JPEGs an app writes for its extensions; the tvO
 * **Topics:** [app-extensions](https://github.com/topics/app-extensions), [app-groups](https://github.com/topics/app-groups), [emulation](https://github.com/topics/emulation), [emulator](https://github.com/topics/emulator), [ios](https://github.com/topics/ios), [provenance](https://github.com/topics/provenance), [retrogaming](https://github.com/topics/retrogaming), [spm](https://github.com/topics/spm), [swift](https://github.com/topics/swift), [swift-package](https://github.com/topics/swift-package), [top-shelf](https://github.com/topics/top-shelf), [tvos](https://github.com/topics/tvos), [widgetkit](https://github.com/topics/widgetkit), [xcframework](https://github.com/topics/xcframework)
 
 ```swift
-.package(url: "https://github.com/Provenance-Emu/PVLibrarySnapshot.git", from: "1.1.0")
+.package(url: "https://github.com/Provenance-Emu/PVLibrarySnapshot.git", from: "1.2.0")
 ```
 
 ## PVHelp
