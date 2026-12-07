@@ -5,7 +5,7 @@ description: Auto-generated system and core reference from Provenance source cod
 # System Reference
 
 {% hint style="info" %}
-**Auto-generated** from [Provenance source code](https://github.com/Provenance-Emu/Provenance) on November 30, 2026. Do not edit manually — changes will be overwritten by the [sync workflow](https://github.com/Provenance-Emu/wiki/actions/workflows/sync-from-source.yml).
+**Auto-generated** from [Provenance source code](https://github.com/Provenance-Emu/Provenance) on December 07, 2026. Do not edit manually — changes will be overwritten by the [sync workflow](https://github.com/Provenance-Emu/wiki/actions/workflows/sync-from-source.yml).
 {% endhint %}
 
 **Quick links:** [Systems](#systems) | [BIOS Requirements](#bios-requirements) | [File Extensions](#supported-file-extensions) | [Core Matrix](#core-to-system-matrix) | [Cheat Support](#cheat-support) | [Skin Identifiers](#skin-identifiers)
@@ -226,7 +226,7 @@ Provenance supports **58 systems** (15 additional in development or disabled).
 | Atari 7800 | `.a78`, `.bin`, `.cdf`, `.zip` |
 | Atari Lynx | `.lnx`, `.o`, `.zip` |
 | Atari Jaguar | `.abs`, `.bin`, `.cof`, `.j64`, `.jag`, `.prg`, `.rom`, `.zip` |
-| Atari Jaguar CD | `.cdi`, `.cue` |
+| Atari Jaguar CD | `.cdi`, `.chd`, `.cue` |
 | WonderSwan | `.ws` |
 | WonderSwan | `.wsc` |
 | CBS ColecoVision | `.col`, `.cv`, `.rom` |
@@ -287,27 +287,27 @@ Shows which emulator cores are available for each system.
 | System | Available Cores | Versions |
 |:---|:---|:---|
 | Atari 2600 | [Atari 2600](https://docs.libretro.com/library/stella/), [Stella](https://stella-emu.github.io), [Stella (Current)](https://stella-emu.github.io), [Stella 2023](https://stella-emu.github.io) | 6.6, 8.0_pre, Nightly, Nightly |
-| Atari 5200 | [Atari 5200](https://docs.libretro.com/library/atari800/), [Atari 800](https://atari800.github.io) | 3.1.0, 7.2.1 |
-| Atari 8bit Computer | [Atari 400/800/600XL/800XL/130XE](https://docs.libretro.com/library/atari800/), [Atari 800](https://atari800.github.io) | 3.1.0, 7.2.1 |
+| Atari 5200 | [Atari 5200](https://docs.libretro.com/library/atari800/), [Atari 800](https://atari800.github.io) | 3.1.0, 7.2.1 98cc2dc7 |
+| Atari 8bit Computer | [Atari 400/800/600XL/800XL/130XE](https://docs.libretro.com/library/atari800/), [Atari 800](https://atari800.github.io) | 3.1.0, 7.2.1 98cc2dc7 |
 | Atari ST | [Atari ST/STE/TT/Falcon](https://docs.libretro.com/library/hatari/) | 1.8 |
 | Atari 7800 | [Atari 7800](https://docs.libretro.com/library/prosystem/), [ProSystem](https://gstanton.github.io/ProSystem1_3/) | 1.3e, 1.3 |
 | Atari Lynx | [Atari Lynx](https://docs.libretro.com/library/beetle_lynx/), [Handy (Atari Lynx)](https://github.com/libretro/libretro-handy), [Mednafen](https://mednafen.github.io) | 1.24.0, Nightly, 1.32.1 |
-| Atari Jaguar | [Atari Jaguar (Virtual Jaguar)](https://docs.libretro.com/library/virtual_jaguar/) | 2.1.0 |
-| Atari Jaguar CD | [Atari Jaguar (Virtual Jaguar)](https://docs.libretro.com/library/virtual_jaguar/) | 2.1.0 |
+| Atari Jaguar | [Atari Jaguar (Virtual Jaguar)](https://github.com/Provenance-Emu/virtualjaguar-libretro) | 3.13.1 |
+| Atari Jaguar CD | [Atari Jaguar (Virtual Jaguar)](https://github.com/Provenance-Emu/virtualjaguar-libretro) | 3.13.1 |
 | WonderSwan | [Beetle WonderSwan](https://github.com/libretro/beetle-wswan-libretro), [Mednafen](https://mednafen.github.io) | Nightly, 1.32.1 |
 | WonderSwan | [Beetle WonderSwan](https://github.com/libretro/beetle-wswan-libretro), [Mednafen](https://mednafen.github.io) | Nightly, 1.32.1 |
 | CBS ColecoVision | [Gearcoleco](https://github.com/drhelius/Gearcoleco), [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro) | Nightly, Nightly |
 | CPS-1 | [FBAlpha CPS1](https://github.com/libretro/fbalpha) | Nightly |
 | CPS-2 | [FBAlpha CPS2](https://github.com/libretro/fbalpha) | Nightly |
 | CPS-3 | [FBAlpha CPS3](https://github.com/libretro/fbalpha) | Nightly |
-| Enterprise 128 | [EP128Emu](https://ep128emu.sourceforge.net/about.html), [EP128Emu](https://ep128emu.sourceforge.net/about.html) | 2.0.11, 2.0.11 |
+| Enterprise 128 | [EP128Emu](https://ep128emu.sourceforge.net/about.html), [EP128Emu](https://ep128emu.sourceforge.net/about.html) | v1.2.13, v1.2.13 |
 | IBM PC DOS | [DosBox-Pure](https://github.com/schellingb/dosbox-pure) | 0.9.2 |
 | RetroArch | [2048](https://github.com/libretro/libretro-2048), [Atari 400/800/600XL/800XL/130XE](https://docs.libretro.com/library/atari800/), [Commodore - C128](https://github.com/libretro/vice-libretro), [Commodore - C64](https://github.com/libretro/vice-libretro), [Commodore - C64 (x64sc)](https://github.com/libretro/vice-libretro), [Commodore - PET](https://github.com/libretro/vice-libretro), [Commodore - Plus/4](https://github.com/libretro/vice-libretro), [Commodore - VIC-20](https://github.com/libretro/vice-libretro), [DosBox-Pure](https://github.com/schellingb/dosbox-pure), [MAME (Current)](https://docs.libretro.com/development/cores/core-specific/mame/), [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro), [MelonDS DS](https://docs.libretro.com/library/melonds_ds/), [Mr.Boom](https://docs.libretro.com/library/mr_boom/), [NooDS](https://github.com/Hydr8gon/NooDS), [Opera](https://github.com/libretro/opera-libretro), [PUAE (Amiga)](https://github.com/libretro/libretro-uae), [PUAE 2021 (Amiga)](https://github.com/libretro/libretro-uae), [PalmOS (Mu)](https://docs.libretro.com/library/mu/), [Philips - P2000T](https://github.com/p2000t/M2000), [Rick Dangerous](https://github.com/libretro/xrick-libretro), [Sharp X1](https://github.com/libretro/xmil-libretro), [Sinclair - ZX Spectrum](https://github.com/libretro/fuse-libretro) | Nightly, 3.1.0, Nightly, Nightly, Nightly, Nightly, Nightly, Nightly, 0.9.2, v0.258, Nightly, git, Nightly, git, 1.0.0, Nightly, Nightly, Nightly, Nightly, Nightly, Nightly, Nightly |
 | MAME | [FBNeo](https://github.com/libretro/FBNeo), [MAME (Current)](https://docs.libretro.com/development/cores/core-specific/mame/), [MAME 2000](https://github.com/libretro/mame2000-libretro), [MAME 2003](https://github.com/libretro/mame2003-libretro), [MAME 2003 Plus](https://github.com/libretro/mame2003-plus-libretro), [MAME 2010](https://github.com/libretro/mame2010-libretro) | v1.0.0.02, v0.258, v0.139, v0.139, v0.139, v0.139 |
 | Magnavox Odyssey2 | [O2EM (Odyssey 2)](https://github.com/libretro/libretro-o2em) | Nightly |
 | Mattel Intellivision | [FreeINTV](https://github.com/libretro/FreeIntv) | Nightly |
-| MSX | [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro), [fMSX](https://github.com/libretro/fmsx-libretro) | Nightly, Nightly |
-| MSX2 | [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro), [fMSX](https://github.com/libretro/fmsx-libretro) | Nightly, Nightly |
+| MSX | [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro), [fMSX](https://github.com/libretro/fmsx-libretro) | Nightly, 6.0 |
+| MSX2 | [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro), [fMSX](https://github.com/libretro/fmsx-libretro) | Nightly, 6.0 |
 | PC98 | [NP2Kai (PC-98)](https://github.com/AZO234/NP2kai) | rev.22-145 |
 | TurboGrafx-16 | [Beetle PC Engine](https://github.com/libretro/beetle-pce-libretro), [Beetle PC Engine Fast](https://github.com/libretro/beetle-pce-fast-libretro), [Beetle Supergrafx (PC Engine)](https://github.com/libretro/beetle-supergrafx-libretro), [Mednafen](https://mednafen.github.io) | Nightly, Nightly, v1.29.0, 1.32.1 |
 | TurboGrafx-CD | [Beetle PC Engine](https://github.com/libretro/beetle-pce-libretro), [Beetle PC Engine Fast](https://github.com/libretro/beetle-pce-fast-libretro), [Beetle Supergrafx (PC Engine)](https://github.com/libretro/beetle-supergrafx-libretro), [Mednafen](https://mednafen.github.io) | Nightly, Nightly, v1.29.0, 1.32.1 |
@@ -315,13 +315,13 @@ Shows which emulator cores are available for each system.
 | PCFX | [Beetle PC-FX](https://github.com/libretro/beetle-pcfx-libretro), [Mednafen](https://mednafen.github.io) | Nightly, 1.32.1 |
 | Nintendo | [FCEUX](https://sourceforge.net/projects/fceultra/), [FCEUmm](https://github.com/libretro/libretro-fceumm), [Mednafen](https://mednafen.github.io), [Nestopia](https://github.com/libretro/nestopia), [QuickNES](https://github.com/libretro/QuickNES_Core) | 2.8.0, nightly, 1.32.1, v1.51.1, Nightly |
 | Famicom Disk System | [FCEUX](https://sourceforge.net/projects/fceultra/), [FCEUmm](https://github.com/libretro/libretro-fceumm), [Mednafen](https://mednafen.github.io), [Nestopia](https://github.com/libretro/nestopia) | 2.8.0, nightly, 1.32.1, v1.51.1 |
-| Game Boy | [Gambatte](https://github.com/libretro/gambatte-libretro), [Gambatte](https://github.com/sinamas/gambatte), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | Nightly, 0.5.0, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
-| Super Nintendo | [BSNES](https://docs.libretro.com/library/bsnes/), [BSNES HD](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Accuracy)](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Balanced)](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Performance)](https://github.com/libretro/bsnes-mercury), [Beetle SNES](https://github.com/libretro/beetle-bsnes-libretro), [Mednafen](https://mednafen.github.io), [Snes9x](https://docs.libretro.com/library/snes9x/), [Snes9x](https://www.snes9x.com), [Snes9x 2002](https://github.com/libretro/snes9x2002), [Snes9x 2005](https://github.com/libretro/snes9x2005), [Snes9x 2005 Plus](https://github.com/libretro/snes9x2005), [Snes9x 2010](https://github.com/libretro/snes9x2010) | nightly, nightly, nightly, nightly, nightly, Nightly, 1.32.1, 1.61, 1.60, Nightly, Nightly, Nightly, Nightly |
+| Game Boy | [Gambatte](https://github.com/sinamas/gambatte), [Gambatte](https://github.com/libretro/gambatte-libretro), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | 0.5.0, Nightly, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
+| Super Nintendo | [BSNES](https://docs.libretro.com/library/bsnes/), [BSNES HD](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Accuracy)](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Balanced)](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Performance)](https://github.com/libretro/bsnes-mercury), [Beetle SNES](https://github.com/libretro/beetle-bsnes-libretro), [Mednafen](https://mednafen.github.io), [Snes9x](https://www.snes9x.com), [Snes9x](https://docs.libretro.com/library/snes9x/), [Snes9x 2002](https://github.com/libretro/snes9x2002), [Snes9x 2005](https://github.com/libretro/snes9x2005), [Snes9x 2005 Plus](https://github.com/libretro/snes9x2005), [Snes9x 2010](https://github.com/libretro/snes9x2010) | nightly, nightly, nightly, nightly, nightly, Nightly, 1.32.1, 1.60, 1.61, Nightly, Nightly, Nightly, Nightly |
 | Virtual Boy | [Beetle VB](https://github.com/libretro/beetle-vb-libretro), [Mednafen](https://mednafen.github.io) | v0.9.36.1, 1.32.1 |
 | Nintendo 64 | [Mupen64Plus](https://github.com/mupen64plus), [Mupen64Plus-Next](https://github.com/libretro/mupen64plus-libretro-nx) | 2.5, 2024.10.29 |
-| Game Boy Color | [Gambatte](https://github.com/libretro/gambatte-libretro), [Gambatte](https://github.com/sinamas/gambatte), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | Nightly, 0.5.0, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
+| Game Boy Color | [Gambatte](https://github.com/sinamas/gambatte), [Gambatte](https://github.com/libretro/gambatte-libretro), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | 0.5.0, Nightly, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
 | GameCube | [Dolphin](https://github.com/Provenance-Emu/iCube) | 14.3 |
-| Game Boy Advance | [Beetle GBA](https://github.com/libretro/beetle-gba-libretro), [Mednafen](https://mednafen.github.io), [VBA Next](https://github.com/libretro/vba-next), [VBA-M](https://docs.libretro.com/library/vba_m/), [VisualBoyAdvance](https://github.com/visualboyadvance-m/visualboyadvance-m), [gpSP](https://github.com/libretro/gpsp), [mGBA](https://github.com/libretro/mgba), [mGBA](https://mgba.io/) | v0.9.36, 1.32.1, Nightly, nightly, 2.2.3, Nightly, v0.10-dev, 0.11-9204-c4fe856f |
+| Game Boy Advance | [Beetle GBA](https://github.com/libretro/beetle-gba-libretro), [Mednafen](https://mednafen.github.io), [VBA Next](https://github.com/libretro/vba-next), [VBA-M](https://docs.libretro.com/library/vba_m/), [VisualBoyAdvance](https://github.com/visualboyadvance-m/visualboyadvance-m), [gpSP](https://github.com/libretro/gpsp), [mGBA](https://mgba.io/), [mGBA](https://github.com/libretro/mgba) | v0.9.36, 1.32.1, Nightly, nightly, 2.2.3, Nightly, 0.11-9204-c4fe856f, v0.10-dev |
 | Pokémon mini | [PokeMini](https://docs.libretro.com/library/pokemini/) | Nightly |
 | DS | [DeSmuME](https://docs.libretro.com/library/desmume/), [MelonDS](https://melonds.kuribo64.net), [MelonDS DS](https://docs.libretro.com/library/melonds_ds/), [NooDS](https://github.com/Hydr8gon/NooDS) | git, 0.9.4, git, git |
 | 3DS | [Azahar](https://azahar-emu.org), [EmuThreeds](https://github.com/Provenance-Emu/emuThreeDS) | 2126.1.2+provenance, 1.0.6 |
@@ -330,20 +330,20 @@ Shows which emulator cores are available for each system.
 | Neo Geo CD | [NeoCD](https://github.com/libretro/neocd_libretro) | Nightly |
 | Neo Geo Pocket | [Beetle Neopop](https://docs.libretro.com/library/beetle_neopop/), [Mednafen](https://mednafen.github.io), [RACE](https://docs.libretro.com/library/race/) | v0.9.36.1, 1.32.1, v2.16 |
 | Neo Geo Pocket Color | [Beetle Neopop](https://docs.libretro.com/library/beetle_neopop/), [Mednafen](https://mednafen.github.io), [RACE](https://docs.libretro.com/library/race/) | v0.9.36.1, 1.32.1, v2.16 |
-| SG-1000 | [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide), [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro) | 1.7.4, v1.7.4, nightly, Nightly |
-| Master System | [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide), [SMS Plus GX](https://github.com/libretro/smsplus-gx) | 1.7.4, v1.7.4, nightly, Nightly |
-| Genesis | [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide) | 1.7.4, v1.7.4, nightly |
-| Game Gear | [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide), [SMS Plus GX](https://github.com/libretro/smsplus-gx) | 1.7.4, v1.7.4, nightly, Nightly |
-| Sega CD | [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide) | 1.7.4, v1.7.4, nightly |
+| SG-1000 | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide), [MSX/SVI/ColecoVision/SG-1000 (blueMSX)](https://github.com/libretro/blueMSX-libretro) | v1.7.4, 1.7.4, nightly, Nightly |
+| Master System | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide), [SMS Plus GX](https://github.com/libretro/smsplus-gx) | v1.7.4, 1.7.4, nightly, Nightly |
+| Genesis | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide) | v1.7.4, 1.7.4, nightly |
+| Game Gear | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide), [SMS Plus GX](https://github.com/libretro/smsplus-gx) | v1.7.4, 1.7.4, nightly, Nightly |
+| Sega CD | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX), [Genesis Plus GX (Wide)](https://github.com/libretro/Genesis-Plus-GX-Wide) | v1.7.4, 1.7.4, nightly |
 | 32X | [PicoDrive](https://github.com/notaz/picodrive) | 2.04 |
 | Saturn | [Beetle Saturn](https://github.com/libretro/beetle-saturn-libretro), [Mednafen](https://mednafen.github.io), [Yabause (Saturn)](https://github.com/libretro/yabause) | v0.9.45.1, 1.32.1, v0.9.15 |
 | Dreamcast | [Flycast JIT-less (Provenance Beta)](https://github.com/flyinghead/flycast) | 2.0 |
 | Smith Engineering Vectrex | [VecX](https://docs.libretro.com/library/vecx/) | Nightly |
 | PlayStation | [Beetle PSX (HW Renderer)](https://github.com/libretro/beetle-psx-libretro), [Beetle PSX (SW Renderer)](https://github.com/libretro/beetle-psx-libretro), [Mednafen](https://mednafen.github.io), [PCSX ReARMed](https://docs.libretro.com/library/pcsx_rearmed/) | 0.9.44.1, 0.9.44.1, 1.32.1, r21 |
-| PlayStation Portable | [PPSSPP](https://docs.libretro.com/library/ppsspp/), [PPSSPP](https://github.com/hrydgard/ppsspp.git), [PPSSPP](https://github.com/hrydgard/ppsspp.git) | Git, v1.13.2-2467, v1.13.2-2467 |
+| PlayStation Portable | [PPSSPP](https://github.com/Provenance-Emu/ppsspp), [PPSSPP](https://github.com/Provenance-Emu/ppsspp), [PPSSPP](https://docs.libretro.com/library/ppsspp/) | v1.20.4, v1.20.4, Git |
 | Game Music | [Game Music Emu](https://docs.libretro.com/library/game_music_emu/) | v0.6.3 |
 | Supervision | [Potator](https://github.com/libretro/potator) | v20200223 |
-| ZX Spectrum | [EP128Emu](https://ep128emu.sourceforge.net/about.html), [EP128Emu](https://ep128emu.sourceforge.net/about.html), [Sinclair - ZX Spectrum](https://github.com/libretro/fuse-libretro) | 2.0.11, 2.0.11, Nightly |
+| ZX Spectrum | [EP128Emu](https://ep128emu.sourceforge.net/about.html), [EP128Emu](https://ep128emu.sourceforge.net/about.html), [Sinclair - ZX Spectrum](https://github.com/libretro/fuse-libretro) | v1.2.13, v1.2.13, Nightly |
 
 ---
 
@@ -353,6 +353,7 @@ Cores declaring cheat support in their `Core.plist` metadata:
 
 | Core | Systems | Cheat Formats |
 |:---|:---|:---|
+| Atari Jaguar (Virtual Jaguar) | Jaguar, Jaguar CD | Pro Action Replay, Game Shark, Raw Code |
 | FCEUX | FDS, NES | Game Genie |
 | Gambatte | GB, GBC | Game Genie, Game Shark |
 | Genesis Plus GX | Game Gear, SG, SMS, SCD, SG-1000 | Game Genie, Pro Action Replay |
