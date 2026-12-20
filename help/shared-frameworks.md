@@ -12,9 +12,9 @@ None of these packages knows which app it is in. App group names, CloudKit conta
 
 | Package | What it does | Latest | Used by | Platforms |
 |---|---|---|---|---|
-| [SkinKit](#skinkit) | Controller skins: `.deltaskin` / `.manicskin` parsing, the Format 2 renderer, the skin manager and store browser, RetroArch overlay import, and the TV bezels around the picture (`SkinKitBezels`). | [0.17.1](https://github.com/Provenance-Emu/SkinKit/releases/tag/0.17.1) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, visionOS 1 |
-| [GamepadKit](#gamepadkit) | Controller handling: element-name mapping, positional fallback for plain HID pads, pad family detection, pause triggers, and a synthesized extended gamepad for pads iOS exposes without one (Switch Online SNES / N64 / Mega Drive, generic USB and Bluetooth pads). | [0.4.0](https://github.com/Provenance-Emu/GamepadKit/releases/tag/0.4.0) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, visionOS 1 |
-| [PVSystems](#pvsystems) | `SystemIdentifier` and per-system metadata: TheGamesDB / libretrodb / OpenVGDB IDs, RetroAchievements console IDs, the per-game BIOS manifest. | [1.0.4](https://github.com/Provenance-Emu/PVSystems/releases/tag/1.0.4) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
+| [SkinKit](#skinkit) | Controller skins: `.deltaskin` / `.manicskin` parsing, the Format 2 renderer, the skin manager and store browser, RetroArch overlay import, and the TV bezels around the picture (`SkinKitBezels`). | [0.17.3](https://github.com/Provenance-Emu/SkinKit/releases/tag/0.17.3) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, visionOS 1 |
+| [GamepadKit](#gamepadkit) | Controller handling: element-name mapping, positional fallback for plain HID pads, pad family detection, pause triggers, and a synthesized extended gamepad for pads iOS exposes without one (Switch Online SNES / N64 / Mega Drive, generic USB and Bluetooth pads). | [0.4.1](https://github.com/Provenance-Emu/GamepadKit/releases/tag/0.4.1) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, visionOS 1 |
+| [PVSystems](#pvsystems) | `SystemIdentifier` and per-system metadata: TheGamesDB / libretrodb / OpenVGDB IDs, RetroAchievements console IDs, the per-game BIOS manifest. | [1.0.5](https://github.com/Provenance-Emu/PVSystems/releases/tag/1.0.5) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
 | [PVLookup](#pvlookup) | Game metadata, artwork and cheat lookup over libretrodb, OpenVGDB, TheGamesDB, ShiraGame and the libretro cheat database. Ships no database bytes; they are release assets fetched at build time. | [1.2.2](https://github.com/Provenance-Emu/PVLookup/releases/tag/1.2.2) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
 | [PVPatchEngine](#pvpatchengine) | Streaming ROM and disc patch engine: IPS, BPS, UPS, PPF and xdelta3, with bounded memory and 64-bit offsets. C core, Swift API. | [1.0.5](https://github.com/Provenance-Emu/PVPatchEngine/releases/tag/1.0.5) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVWebServer](#pvwebserver) | HTTP and WebDAV server on one port, built on Network.framework, with a route registry. Powers the in-app file manager and uploads. | [1.3.6](https://github.com/Provenance-Emu/PVWebServer/releases/tag/1.3.6) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 11, watchOS 9, visionOS 1 |
@@ -36,7 +36,7 @@ Every package is a plain SwiftPM package with version tags. In `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Provenance-Emu/SkinKit.git", from: "0.17.1")
+    .package(url: "https://github.com/Provenance-Emu/SkinKit.git", from: "0.17.3")
 ],
 targets: [
     .target(name: "MyApp", dependencies: [
@@ -58,7 +58,7 @@ Packages at `0.x` (SkinKit, GamepadKit, PVWidgets, PVRemoteLibrary) may break th
 Controller skins: `.deltaskin` / `.manicskin` parsing, the Format 2 renderer, the skin manager and store browser, RetroArch overlay import, and the TV bezels around the picture (`SkinKitBezels`).
 
 * **Repository:** [github.com/Provenance-Emu/SkinKit](https://github.com/Provenance-Emu/SkinKit)
-* **Latest version:** [0.17.1](https://github.com/Provenance-Emu/SkinKit/releases/tag/0.17.1), released 2026-12-18 (prebuilt XCFramework)
+* **Latest version:** [0.17.3](https://github.com/Provenance-Emu/SkinKit/releases/tag/0.17.3), released 2026-12-20 (prebuilt XCFramework)
 * **Releases:** [all versions](https://github.com/Provenance-Emu/SkinKit/releases)
 * **Used by:** Provenance, iFly, iCube
 * **Platforms:** iOS 17, tvOS 17, macOS 14, visionOS 1
@@ -67,7 +67,7 @@ Controller skins: `.deltaskin` / `.manicskin` parsing, the Format 2 renderer, th
 * **Topics:** [controller-skin](https://github.com/topics/controller-skin), [crt-bezel](https://github.com/topics/crt-bezel), [delta-skins](https://github.com/topics/delta-skins), [deltaskin](https://github.com/topics/deltaskin), [emulation](https://github.com/topics/emulation), [emulator](https://github.com/topics/emulator), [emuskin](https://github.com/topics/emuskin), [ios](https://github.com/topics/ios), [manicskin](https://github.com/topics/manicskin), [provenance](https://github.com/topics/provenance), [retroarch-overlay](https://github.com/topics/retroarch-overlay), [retrogaming](https://github.com/topics/retrogaming), [spm](https://github.com/topics/spm), [swift](https://github.com/topics/swift), [swift-package](https://github.com/topics/swift-package), [swiftui](https://github.com/topics/swiftui), [touch-controls](https://github.com/topics/touch-controls), [tvos](https://github.com/topics/tvos), [xcframework](https://github.com/topics/xcframework)
 
 ```swift
-.package(url: "https://github.com/Provenance-Emu/SkinKit.git", .upToNextMinor(from: "0.17.1"))
+.package(url: "https://github.com/Provenance-Emu/SkinKit.git", .upToNextMinor(from: "0.17.3"))
 ```
 
 Skins themselves are in the [skin catalog](https://emuskins.com). See the [Skins guide](../info/skins-guide.md) and [Skin Format 2.0](../info/skin-format-2.md).
@@ -77,7 +77,7 @@ Skins themselves are in the [skin catalog](https://emuskins.com). See the [Skins
 Controller handling: element-name mapping, positional fallback for plain HID pads, pad family detection, pause triggers, and a synthesized extended gamepad for pads iOS exposes without one (Switch Online SNES / N64 / Mega Drive, generic USB and Bluetooth pads).
 
 * **Repository:** [github.com/Provenance-Emu/GamepadKit](https://github.com/Provenance-Emu/GamepadKit)
-* **Latest version:** [0.4.0](https://github.com/Provenance-Emu/GamepadKit/releases/tag/0.4.0), released 2026-12-03 (prebuilt XCFramework)
+* **Latest version:** [0.4.1](https://github.com/Provenance-Emu/GamepadKit/releases/tag/0.4.1), released 2026-12-20 (prebuilt XCFramework)
 * **Releases:** [all versions](https://github.com/Provenance-Emu/GamepadKit/releases)
 * **Used by:** Provenance, iFly, iCube
 * **Platforms:** iOS 17, tvOS 17, macOS 14, visionOS 1
@@ -86,7 +86,7 @@ Controller handling: element-name mapping, positional fallback for plain HID pad
 * **Topics:** [bluetooth-controller](https://github.com/topics/bluetooth-controller), [emulation](https://github.com/topics/emulation), [emulator](https://github.com/topics/emulator), [game-controller](https://github.com/topics/game-controller), [gamecontroller](https://github.com/topics/gamecontroller), [gamepad](https://github.com/topics/gamepad), [hid](https://github.com/topics/hid), [ios](https://github.com/topics/ios), [mfi](https://github.com/topics/mfi), [provenance](https://github.com/topics/provenance), [retrogaming](https://github.com/topics/retrogaming), [spm](https://github.com/topics/spm), [swift](https://github.com/topics/swift), [swift-package](https://github.com/topics/swift-package), [tvos](https://github.com/topics/tvos), [xcframework](https://github.com/topics/xcframework)
 
 ```swift
-.package(url: "https://github.com/Provenance-Emu/GamepadKit.git", .upToNextMinor(from: "0.4.0"))
+.package(url: "https://github.com/Provenance-Emu/GamepadKit.git", .upToNextMinor(from: "0.4.1"))
 ```
 
 ## PVSystems
@@ -94,7 +94,7 @@ Controller handling: element-name mapping, positional fallback for plain HID pad
 `SystemIdentifier` and per-system metadata: TheGamesDB / libretrodb / OpenVGDB IDs, RetroAchievements console IDs, the per-game BIOS manifest.
 
 * **Repository:** [github.com/Provenance-Emu/PVSystems](https://github.com/Provenance-Emu/PVSystems)
-* **Latest version:** [1.0.4](https://github.com/Provenance-Emu/PVSystems/releases/tag/1.0.4), released 2026-12-01 (prebuilt XCFramework)
+* **Latest version:** [1.0.5](https://github.com/Provenance-Emu/PVSystems/releases/tag/1.0.5), released 2026-12-20 (prebuilt XCFramework)
 * **Releases:** [all versions](https://github.com/Provenance-Emu/PVSystems/releases)
 * **Used by:** Provenance, iFly, iCube
 * **Platforms:** iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1
@@ -103,7 +103,7 @@ Controller handling: element-name mapping, positional fallback for plain HID pad
 * **Topics:** [emulation](https://github.com/topics/emulation), [emulator](https://github.com/topics/emulator), [game-systems](https://github.com/topics/game-systems), [ios](https://github.com/topics/ios), [libretro](https://github.com/topics/libretro), [metadata](https://github.com/topics/metadata), [provenance](https://github.com/topics/provenance), [retroachievements](https://github.com/topics/retroachievements), [retrogaming](https://github.com/topics/retrogaming), [spm](https://github.com/topics/spm), [swift](https://github.com/topics/swift), [swift-package](https://github.com/topics/swift-package), [tvos](https://github.com/topics/tvos), [xcframework](https://github.com/topics/xcframework)
 
 ```swift
-.package(url: "https://github.com/Provenance-Emu/PVSystems.git", from: "1.0.4")
+.package(url: "https://github.com/Provenance-Emu/PVSystems.git", from: "1.0.5")
 ```
 
 ## PVLookup
