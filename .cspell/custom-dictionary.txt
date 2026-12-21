@@ -36,6 +36,7 @@ cdimono
 cdirip
 cdrdao
 certutil
+Cemu
 CHD
 chdman
 Chrono
