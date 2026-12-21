@@ -5,7 +5,7 @@ description: Auto-generated system and core reference from Provenance source cod
 # System Reference
 
 {% hint style="info" %}
-**Auto-generated** from [Provenance source code](https://github.com/Provenance-Emu/Provenance) on December 15, 2026. Do not edit manually — changes will be overwritten by the [sync workflow](https://github.com/Provenance-Emu/wiki/actions/workflows/sync-from-source.yml).
+**Auto-generated** from [Provenance source code](https://github.com/Provenance-Emu/Provenance) on December 21, 2026. Do not edit manually — changes will be overwritten by the [sync workflow](https://github.com/Provenance-Emu/wiki/actions/workflows/sync-from-source.yml).
 {% endhint %}
 
 **Quick links:** [Systems](#systems) | [BIOS Requirements](#bios-requirements) | [File Extensions](#supported-file-extensions) | [Core Matrix](#core-to-system-matrix) | [Cheat Support](#cheat-support) | [Skin Identifiers](#skin-identifiers)
@@ -14,7 +14,7 @@ description: Auto-generated system and core reference from Provenance source cod
 
 ## Systems
 
-Provenance supports **58 systems** (15 additional in development or disabled).
+Provenance supports **60 systems** (15 additional in development or disabled).
 
 | Manufacturer | System | Short | Year | Bits | Screen | Portable | CD | Rumble | BIOS |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
@@ -57,6 +57,7 @@ Provenance supports **58 systems** (15 additional in development or disabled).
 | Nintendo | Pokémon mini | Pm | 2001 | 8 | DotMatrix | Yes |  |  | 🔶 Optional |
 | Nintendo | DS | DS | 2004 | 32 | ColorLCD | Yes |  |  | 🔶 Optional |
 | Nintendo | 3DS | 3DS | 2011 | 32 | ColorLCD | Yes |  |  |  |
+| Nintendo | Wii U | Wii U | 2012 | 64 | LCD |  | Yes | Yes |  |
 | Panasonic | 3DO | 3DO | 1993 | 32 | CRT |  |  |  | ✅ Required |
 | SNK | Neo Geo | NeoGeo | 1990 | 24 | MonoLCD |  |  |  | ✅ Required |
 | SNK | Neo Geo CD | NeoGeoCD | 1994 | 24 | CRT |  | Yes |  | ✅ Required |
@@ -73,6 +74,7 @@ Provenance supports **58 systems** (15 additional in development or disabled).
 | Smith Engineering | Smith Engineering Vectrex | Vectrex | 1982 | 8 | CRT |  |  |  |  |
 | Sony | PlayStation | PSX | 1994 | 32 | CRT |  | Yes | Yes | ✅ Required |
 | Sony | PlayStation Portable | PSP | 2004 | 32 | ColorLCD | Yes | Yes | Yes |  |
+| Sony | PlayStation 3 | PS3 | 2006 | 64 | LCD |  | Yes | Yes |  |
 | Various | Game Music | GME | 1980 | 0 | CRT |  |  |  |  |
 | Watara | Supervision | Supervision | 1992 | 8 | DotMatrix | Yes |  |  |  |
 | ZX | ZX Spectrum | Z80 | 1980 | 16 | CRT |  |  |  |  |
@@ -258,6 +260,7 @@ Provenance supports **58 systems** (15 additional in development or disabled).
 | Pokémon mini | `.min` |
 | DS | `.ids`, `.nds`, `.zip` |
 | 3DS | `.3ds`, `.3dsx`, `.app`, `.axf`, `.cci`, `.cia`, `.cxi`, `.elf`, `.zip` |
+| Wii U | `.elf`, `.iso`, `.rpx`, `.tmd`, `.wua`, `.wud`, `.wux` |
 | 3DO | `.chd`, `.cue`, `.iso`, `.m3u`, `.zip` |
 | Neo Geo | `.cmd`, `.neo`, `.ng`, `.zip` |
 | Neo Geo CD | `.chd`, `.cue`, `.iso`, `.m3u` |
@@ -274,6 +277,7 @@ Provenance supports **58 systems** (15 additional in development or disabled).
 | Smith Engineering Vectrex | `.vec` |
 | PlayStation | `.ccd`, `.chd`, `.cue`, `.m3u`, `.pbp`, `.toc`, `.zip` |
 | PlayStation Portable | `.7z`, `.cso`, `.cue`, `.elf`, `.iso`, `.pbp`, `.zip` |
+| PlayStation 3 | `.bin`, `.elf`, `.iso`, `.pkg`, `.self`, `.sfb`, `.sfo` |
 | Game Music | `.ay`, `.gbs`, `.gym`, `.hes`, `.kss`, `.nsf`, `.nsfe`, `.sap`, `.spc`, `.vgm`, `.vgz` |
 | Supervision | `.bin`, `.sv` |
 | ZX Spectrum | `.tzx`, `.z80` |
@@ -315,16 +319,17 @@ Shows which emulator cores are available for each system.
 | PCFX | [Beetle PC-FX](https://github.com/libretro/beetle-pcfx-libretro), [Mednafen](https://mednafen.github.io) | Nightly, 1.32.1 |
 | Nintendo | [FCEUX](https://sourceforge.net/projects/fceultra/), [FCEUmm](https://github.com/libretro/libretro-fceumm), [Mednafen](https://mednafen.github.io), [Nestopia](https://github.com/libretro/nestopia), [QuickNES](https://github.com/libretro/QuickNES_Core) | 2.8.0, nightly, 1.32.1, v1.51.1, Nightly |
 | Famicom Disk System | [FCEUX](https://sourceforge.net/projects/fceultra/), [FCEUmm](https://github.com/libretro/libretro-fceumm), [Mednafen](https://mednafen.github.io), [Nestopia](https://github.com/libretro/nestopia) | 2.8.0, nightly, 1.32.1, v1.51.1 |
-| Game Boy | [Gambatte](https://github.com/libretro/gambatte-libretro), [Gambatte](https://github.com/sinamas/gambatte), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | Nightly, 0.5.0, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
+| Game Boy | [Gambatte](https://github.com/libretro/gambatte-libretro), [Gambatte](https://github.com/Provenance-Emu/gambatte-core), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | Nightly, 0.5.0-core.d11e2ff, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
 | Super Nintendo | [BSNES](https://docs.libretro.com/library/bsnes/), [BSNES HD](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Accuracy)](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Balanced)](https://docs.libretro.com/library/bsnes/), [BSNES Mercury (Performance)](https://github.com/libretro/bsnes-mercury), [Beetle SNES](https://github.com/libretro/beetle-bsnes-libretro), [Mednafen](https://mednafen.github.io), [Snes9x](https://docs.libretro.com/library/snes9x/), [Snes9x](https://www.snes9x.com), [Snes9x 2002](https://github.com/libretro/snes9x2002), [Snes9x 2005](https://github.com/libretro/snes9x2005), [Snes9x 2005 Plus](https://github.com/libretro/snes9x2005), [Snes9x 2010](https://github.com/libretro/snes9x2010) | nightly, nightly, nightly, nightly, nightly, Nightly, 1.32.1, 1.61, 1.60, Nightly, Nightly, Nightly, Nightly |
 | Virtual Boy | [Beetle VB](https://github.com/libretro/beetle-vb-libretro), [Mednafen](https://mednafen.github.io) | v0.9.36.1, 1.32.1 |
 | Nintendo 64 | [Mupen64Plus](https://github.com/mupen64plus), [Mupen64Plus-Next](https://github.com/libretro/mupen64plus-libretro-nx) | 2.5, 2024.10.29 |
-| Game Boy Color | [Gambatte](https://github.com/libretro/gambatte-libretro), [Gambatte](https://github.com/sinamas/gambatte), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | Nightly, 0.5.0, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
+| Game Boy Color | [Gambatte](https://github.com/libretro/gambatte-libretro), [Gambatte](https://github.com/Provenance-Emu/gambatte-core), [Mednafen](https://mednafen.github.io), [SameBoy](https://github.com/libretro/SameBoy), [TGBDual](https://github.com/libretro/tgbdual-libretro), [VBA-M](https://docs.libretro.com/library/vba_m/), [mGBA](https://github.com/libretro/mgba) | Nightly, 0.5.0-core.d11e2ff, 1.32.1, v0.14.7, v0.8.3, nightly, v0.10-dev |
 | GameCube | [Dolphin](https://github.com/Provenance-Emu/iCube) | 14.3 |
 | Game Boy Advance | [Beetle GBA](https://github.com/libretro/beetle-gba-libretro), [Mednafen](https://mednafen.github.io), [VBA Next](https://github.com/libretro/vba-next), [VBA-M](https://docs.libretro.com/library/vba_m/), [VisualBoyAdvance](https://github.com/visualboyadvance-m/visualboyadvance-m), [gpSP](https://github.com/libretro/gpsp), [mGBA](https://github.com/libretro/mgba), [mGBA](https://mgba.io/) | v0.9.36, 1.32.1, Nightly, nightly, 2.2.3, Nightly, v0.10-dev, 0.11-9204-c4fe856f |
 | Pokémon mini | [PokeMini](https://docs.libretro.com/library/pokemini/) | Nightly |
 | DS | [DeSmuME](https://docs.libretro.com/library/desmume/), [MelonDS](https://melonds.kuribo64.net), [MelonDS DS](https://docs.libretro.com/library/melonds_ds/), [NooDS](https://github.com/Hydr8gon/NooDS) | git, 0.9.4, git, git |
 | 3DS | [Azahar](https://azahar-emu.org), [EmuThreeds](https://github.com/Provenance-Emu/emuThreeDS) | 2126.1.2+provenance, 1.0.6 |
+| Wii U | [Cemu](https://git.libretro.com/libretro/cemu-libretro) | libretro |
 | 3DO | [Opera](https://github.com/libretro/opera-libretro) | 1.0.0 |
 | Neo Geo | [FBNeo](https://github.com/libretro/FBNeo), [Geolith](https://github.com/libretro/geolith-libretro), [MAME (Current)](https://docs.libretro.com/development/cores/core-specific/mame/) | v1.0.0.02, 2015.02.16, v0.258 |
 | Neo Geo CD | [NeoCD](https://github.com/libretro/neocd_libretro) | Nightly |
@@ -341,6 +346,7 @@ Shows which emulator cores are available for each system.
 | Smith Engineering Vectrex | [VecX](https://docs.libretro.com/library/vecx/) | Nightly |
 | PlayStation | [Beetle PSX (HW Renderer)](https://github.com/libretro/beetle-psx-libretro), [Beetle PSX (SW Renderer)](https://github.com/libretro/beetle-psx-libretro), [Mednafen](https://mednafen.github.io), [PCSX ReARMed](https://docs.libretro.com/library/pcsx_rearmed/) | 0.9.44.1, 0.9.44.1, 1.32.1, r21 |
 | PlayStation Portable | [PPSSPP](https://docs.libretro.com/library/ppsspp/), [PPSSPP](https://github.com/Provenance-Emu/ppsspp), [PPSSPP](https://github.com/Provenance-Emu/ppsspp) | Git, v1.20.4, v1.20.4 |
+| PlayStation 3 | — | — |
 | Game Music | [Game Music Emu](https://docs.libretro.com/library/game_music_emu/) | v0.6.3 |
 | Supervision | [Potator](https://github.com/libretro/potator) | v20200223 |
 | ZX Spectrum | [EP128Emu](https://ep128emu.sourceforge.net/about.html), [EP128Emu](https://ep128emu.sourceforge.net/about.html), [Sinclair - ZX Spectrum](https://github.com/libretro/fuse-libretro) | v1.2.13, v1.2.13, Nightly |
@@ -413,6 +419,7 @@ Use these identifiers when creating `.deltaskin` files. The Browse column links 
 | Pokémon mini | `com.provenance.pokemonmini` | — | — |
 | DS | `com.provenance.ds` | — | [EmuSkins](https://emuskins.com/systems/nds.html) |
 | 3DS | `com.provenance.3ds` | — | [EmuSkins](https://emuskins.com/systems/threeDS.html) |
+| Wii U | `com.provenance.wiiu` | — | — |
 | 3DO | `com.provenance.3DO` | — | — |
 | Neo Geo | `com.provenance.neogeo` | — | — |
 | Neo Geo CD | `com.provenance.neogeocd` | — | — |
@@ -429,6 +436,7 @@ Use these identifiers when creating `.deltaskin` files. The Browse column links 
 | Smith Engineering Vectrex | `com.provenance.vectrex` | — | — |
 | PlayStation | `com.provenance.psx` | `com.rileytestut.delta.game.psx` | [EmuSkins](https://emuskins.com/systems/psx.html) |
 | PlayStation Portable | `com.provenance.psp` | — | [EmuSkins](https://emuskins.com/systems/psp.html) |
+| PlayStation 3 | `com.provenance.ps3` | — | — |
 | Game Music | `com.provenance.music` | — | — |
 | Supervision | `com.provenance.supervision` | — | — |
 | ZX Spectrum | `com.provenance.zxspectrum` | — | — |
