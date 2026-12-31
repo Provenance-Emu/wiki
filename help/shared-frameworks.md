@@ -21,7 +21,7 @@ None of these packages knows which app it is in. App group names, CloudKit conta
 | [PVWidgets](#pvwidgets) | Home screen game widgets: grid and list drawn from the widget's real size, the Show and Layout options, cover decoding. | [0.1.5](https://github.com/Provenance-Emu/PVWidgets/releases/tag/0.1.5) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVLibrarySnapshot](#pvlibrarysnapshot) | The App Group snapshot and cover JPEGs an app writes for its extensions; the tvOS Top Shelf reads it. | [1.2.0](https://github.com/Provenance-Emu/PVLibrarySnapshot/releases/tag/1.2.0) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVHelp](#pvhelp) | In-app help from a GitBook wiki repo: navigation, page fetch and cache, GitBook preprocessing, offline fallback. | [1.0.3](https://github.com/Provenance-Emu/PVHelp/releases/tag/1.0.3) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 9, visionOS 1 |
-| [PVRemoteLibrary](#pvremotelibrary) | One model of "a game somewhere": on this device, on an emulator content server, on a RomM share or on a nearby peer. Matching, merged library rows, an on-disk catalogue and cover cache. | [0.3.7](https://github.com/Provenance-Emu/PVRemoteLibrary/releases/tag/0.3.7) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
+| [PVRemoteLibrary](#pvremotelibrary) | One model of "a game somewhere": on this device, on an emulator content server, on a RomM share or on a nearby peer. Matching, merged library rows, an on-disk catalogue and cover cache. | [0.3.8](https://github.com/Provenance-Emu/PVRemoteLibrary/releases/tag/0.3.8) | Provenance, iFly, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVSyncRules](#pvsyncrules) | What an emulator app syncs: `SyncClassifier` (save state, battery save, ROM, BIOS), `SyncableFileType`, `SyncPolicy`. Pure value types, no I/O. | [1.0.7](https://github.com/Provenance-Emu/PVSyncRules/releases/tag/1.0.7) | iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVCloudSync](#pvcloudsync) | CloudKit sync of user files: scanning, planning, conflict resolution, tombstones, a local trash, retry policy and a CloudKit provider. | [1.2.0](https://github.com/Provenance-Emu/PVCloudSync/releases/tag/1.2.0) | Provenance, iCube | iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1 |
 | [PVContinuity](#pvcontinuity) | Nearby library discovery, trust, manifests and file transfer between devices on the same network. | [1.0.4](https://github.com/Provenance-Emu/PVContinuity/releases/tag/1.0.4) | iCube | iOS 17, tvOS 17, macOS 14 |
@@ -217,7 +217,7 @@ In-app help from a GitBook wiki repo: navigation, page fetch and cache, GitBook 
 One model of "a game somewhere": on this device, on an emulator content server, on a RomM share or on a nearby peer. Matching, merged library rows, an on-disk catalogue and cover cache.
 
 * **Repository:** [github.com/Provenance-Emu/PVRemoteLibrary](https://github.com/Provenance-Emu/PVRemoteLibrary)
-* **Latest version:** [0.3.7](https://github.com/Provenance-Emu/PVRemoteLibrary/releases/tag/0.3.7), released 2026-12-30 (prebuilt XCFramework)
+* **Latest version:** [0.3.8](https://github.com/Provenance-Emu/PVRemoteLibrary/releases/tag/0.3.8), released 2026-12-31 (prebuilt XCFramework)
 * **Releases:** [all versions](https://github.com/Provenance-Emu/PVRemoteLibrary/releases)
 * **Used by:** Provenance, iFly, iCube
 * **Platforms:** iOS 17, tvOS 17, macOS 14, watchOS 10, visionOS 1
@@ -226,7 +226,7 @@ One model of "a game somewhere": on this device, on an emulator content server, 
 * **Topics:** [emulation](https://github.com/topics/emulation), [emulator](https://github.com/topics/emulator), [game-library](https://github.com/topics/game-library), [ios](https://github.com/topics/ios), [library-sync](https://github.com/topics/library-sync), [provenance](https://github.com/topics/provenance), [remote-library](https://github.com/topics/remote-library), [retrogaming](https://github.com/topics/retrogaming), [romm](https://github.com/topics/romm), [spm](https://github.com/topics/spm), [swift](https://github.com/topics/swift), [swift-package](https://github.com/topics/swift-package), [swift-package-manager](https://github.com/topics/swift-package-manager), [swiftui](https://github.com/topics/swiftui), [tvos](https://github.com/topics/tvos), [xcframework](https://github.com/topics/xcframework)
 
 ```swift
-.package(url: "https://github.com/Provenance-Emu/PVRemoteLibrary.git", .upToNextMinor(from: "0.3.7"))
+.package(url: "https://github.com/Provenance-Emu/PVRemoteLibrary.git", .upToNextMinor(from: "0.3.8"))
 ```
 
 ## PVSyncRules
